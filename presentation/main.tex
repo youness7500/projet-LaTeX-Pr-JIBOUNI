@@ -1,0 +1,102 @@
+\documentclass[aspectratio=169]{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\graphicspath{{images/}}
+
+\usetheme{Madrid}
+
+\title{La sécurité des mots de passe}
+\author{Groupe 10}
+\institute{ENTA-Dakhla}
+\date{Décembre 2026}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Introduction}
+  \begin{itemize}
+    \item Les mots de passe : moyen d'authentification le plus répandu.
+    \item Première barrière de protection des comptes et des données.
+    \item Menaces en hausse : piratage, fuites de données, erreurs humaines.
+  \end{itemize}
+  \begin{alertblock}{Problématique}
+    Comment protéger efficacement les mots de passe face à la multiplication des menaces et aux limites du comportement humain ?
+  \end{alertblock}
+\end{frame}
+
+\begin{frame}{Plan}
+  \begin{itemize}
+    \item Axe 1 : Les risques et les menaces
+    \item Axe 2 : Les caractéristiques d'un mot de passe sécurisé
+    \item Axe 3 : Les techniques de protection et de gestion
+    \item Axe 4 : Les bonnes pratiques et les stratégies de sécurisation
+  \end{itemize}
+\end{frame}
+
+\input{chapitres/axe1}
+\input{chapitres/axe2}
+\input{chapitres/axe3}
+\input{chapitres/axe4}
+
+\begin{frame}{Conclusion}
+  \begin{itemize}
+    \item Axe 1 : des menaces nombreuses et en évolution constante.
+    \item Axe 2 : un mot de passe robuste est long, imprévisible et unique.
+    \item Axe 3 : gestionnaires, 2FA et chiffrement renforcent la protection.
+    \item Axe 4 : sensibilisation et vigilance limitent les erreurs humaines.
+  \end{itemize}
+  \begin{block}{À retenir}
+    Aucune mesure ne suffit seule : il faut associer solutions techniques fiables et comportements responsables.
+  \end{block}
+\end{frame}
+
+\begin{frame}{Références}
+  \begin{enumerate}
+  	
+  	\item National Institute of Standards and Technology
+  	(NIST), \textit{Digital Identity Guidelines:
+  		Authentication and Authenticator Management},
+  	SP 800-63B-4, 2025.
+  	
+  	\url{https://pages.nist.gov/800-63-4/sp800-63b.html}
+  	
+  	\item OWASP Foundation,
+  	\textit{Password Storage Cheat Sheet}.
+  	
+  	\url{https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html}
+  	
+  	\item OWASP Foundation,
+  	\textit{Multifactor Authentication Cheat Sheet}.
+  	
+  	\url{https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html}
+  	
+  	\item Cybersecurity and Infrastructure Security Agency
+  	(CISA), \textit{Secure Our World}.
+  	
+  	\url{https://www.cisa.gov/secure-our-world}
+  	
+  	\item Cybermalveillance.gouv.fr,
+  	\textit{Dispositif national d'assistance aux victimes
+  		de cybermalveillance}.
+  	
+  	\url{https://www.cybermalveillance.gouv.fr/}
+  	
+  	
+  	
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}
+	\centering
+	\vfill
+	{\Huge \bfseries Merci pour votre attention}
+	\vfill
+\end{frame}
+
+\end{document}

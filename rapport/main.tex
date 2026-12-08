@@ -1,0 +1,151 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=blue]{hyperref}
+
+
+\newcommand{\auteur}{
+	\begin{tabular}[t]{@{}l@{}}
+		BENBRAHIM Youness \\[4pt]
+		IDELMOU Adam \\[4pt]
+		BENKHOUYA Youssef \\[4pt]
+		FAID Rayane
+	\end{tabular}
+}
+\newcommand{\encadrant}{Pr.JIBOUNI}
+\newcommand{\etablissement}{ENTA-Dakhla}
+\newcommand{\annee}{Année universitaire 2026--2027}
+
+\begin{document}
+
+	\begin{titlepage}
+		\centering
+		\includegraphics[width=0.9\linewidth]{logo-ENTA}\par
+		\vspace{1cm}
+		{\large \etablissement \par}
+		\vspace{2cm}
+		{\Huge \bfseries La sécurité des mots de passe \par}
+		\vspace{0.8cm}
+		{\Large Rapport \par}
+		\vspace{2cm}
+		\begin{tabular}{rl}
+			Réalisé par : & \auteur \\ 
+			Encadré par : & \encadrant \\
+		\end{tabular}
+		\vfill
+		{\large \annee \par}
+	\end{titlepage}
+
+	\tableofcontents
+
+	\chapter*{Introduction générale}
+	\addcontentsline{toc}{chapter}{Introduction générale}
+
+	Les mots de passe restent aujourd'hui le moyen d'authentification
+	le plus répandu pour accéder aux services numériques : messagerie,
+	réseaux sociaux, banque en ligne, espaces éducatifs et
+	professionnels. Ils constituent la première barrière de protection
+	des informations personnelles et professionnelles.
+
+	Pourtant, cette protection est loin d'être infaillible. Les attaques
+	se multiplient, les fuites de données sont fréquentes et le
+	comportement des utilisateurs (mots de passe faibles, réutilisés ou
+	communiqués par erreur) reste une source majeure de vulnérabilité.
+	Leur compromission peut entraîner le vol de données personnelles, des
+	pertes financières et des atteintes à la réputation.
+
+	Dans ce contexte, une question se pose : \textbf{comment protéger
+	efficacement les mots de passe face à la multiplication des menaces
+	et aux limites du comportement humain ?}
+
+	Pour y répondre, ce rapport est organisé en quatre axes :
+
+	\begin{itemize}
+		\item l'\textbf{axe 1} présente les risques et les menaces liés
+		aux mots de passe : piratage des comptes, vol et fuite des
+		identifiants, attaques par force brute et par dictionnaire ;
+		\item l'\textbf{axe 2} étudie les caractéristiques d'un mot de
+		passe sécurisé : longueur, complexité, imprévisibilité et bonnes
+		pratiques de création ;
+		\item l'\textbf{axe 3} expose les techniques de protection et de
+		gestion des mots de passe : gestionnaires de mots de passe,
+		authentification à deux facteurs, stockage sécurisé et
+		chiffrement ;
+		\item l'\textbf{axe 4} présente les bonnes pratiques et les
+		stratégies de sécurisation : sensibilisation des utilisateurs,
+		renouvellement en cas de compromission et prévention contre le
+		phishing.
+	\end{itemize}
+
+	\input{chapitres/axe1}
+	\input{chapitres/axe2}
+	\input{chapitres/axe3}
+	\input{chapitres/axe4}
+
+	\chapter*{Conclusion générale}
+	\addcontentsline{toc}{chapter}{Conclusion générale}
+
+	Ce rapport a montré que la sécurité des mots de passe repose
+	sur plusieurs éléments complémentaires.
+
+	Nous avons d'abord identifié les principales menaces qui pèsent sur
+	les identifiants (axe 1), puis défini les caractéristiques d'un mot
+	de passe robuste : long, imprévisible et unique pour chaque compte
+	(axe 2). Nous avons ensuite étudié les techniques de protection et de
+	gestion : gestionnaires de mots de passe, authentification à deux
+	facteurs, stockage sécurisé et chiffrement (axe 3). Enfin, nous avons
+	montré que ces outils doivent s'accompagner de bonnes pratiques :
+	sensibilisation, réaction rapide en cas de compromission et vigilance
+	face au phishing (axe 4).
+
+	Aucune mesure ne suffit à elle seule : la protection des comptes
+	résulte de l'association de solutions techniques fiables et de
+	comportements responsables. Face à des attaques qui évoluent
+	constamment, la sécurité des mots de passe demande une vigilance et
+	une mise à jour régulières de la part de chacun.
+
+	\chapter*{Références bibliographiques}
+	\addcontentsline{toc}{chapter}{Références bibliographiques}
+
+	\begin{enumerate}
+
+		\item National Institute of Standards and Technology
+		(NIST), \textit{Digital Identity Guidelines:
+			Authentication and Authenticator Management},
+		SP 800-63B-4, 2025.
+
+		\url{https://pages.nist.gov/800-63-4/sp800-63b.html}
+
+		\item OWASP Foundation,
+		\textit{Password Storage Cheat Sheet}.
+
+		\url{https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html}
+
+		\item OWASP Foundation,
+		\textit{Multifactor Authentication Cheat Sheet}.
+
+		\url{https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html}
+
+		\item Cybersecurity and Infrastructure Security Agency
+		(CISA), \textit{Secure Our World}.
+
+		\url{https://www.cisa.gov/secure-our-world}
+
+		\item Cybermalveillance.gouv.fr,
+		\textit{Dispositif national d'assistance aux victimes
+			de cybermalveillance}.
+
+		\url{https://www.cybermalveillance.gouv.fr/}
+
+		\item FIDO Alliance,
+		\textit{FIDO Authentication}.
+
+		\url{https://fidoalliance.org/}
+
+	\end{enumerate}
+
+\end{document}
