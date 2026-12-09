@@ -1,4 +1,129 @@
-
 \begin{frame}{Axe 3 : Les techniques de protection et de gestion des mots de passe}
-  ...
+	
+	\framesubtitle{Vue d'ensemble}
+	\begin{columns}[T]
+		\begin{column}{0.58\textwidth}
+			\begin{block}{Introduction}
+				La protection des mots de passe est essentielle pour garantir la
+				sécurité des comptes et des informations personnelles contre les
+				accès non autorisés.
+			\end{block}
+			
+			\begin{itemize}
+				\item Utiliser des gestionnaires de mots de passe.
+				\item Renforcer la sécurité grâce à l'authentification à deux facteurs.
+				\item Protéger les mots de passe par un stockage sécurisé.
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.38\textwidth}
+			\centering
+			\includegraphics[width=\textwidth,height=4.5cm,keepaspectratio]{bouclier_cadenas.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{3.1 L'utilisation des gestionnaires de mots de passe}
+	\begin{columns}[T]
+		\begin{column}{0.55\textwidth}
+			Un gestionnaire de mots de passe est un outil qui permet de stocker et
+			de gérer plusieurs mots de passe de manière sécurisée.
+			
+			\begin{itemize}
+				\item Générer des mots de passe forts et uniques.
+				\item Stocker les mots de passe dans un coffre-fort numérique.
+				\item Remplir automatiquement les formulaires de connexion.
+				\item Éviter la réutilisation des mêmes mots de passe.
+			\end{itemize}
+			
+			\begin{exampleblock}{Exemples}
+				Bitwarden, KeePass et 1Password.
+			\end{exampleblock}
+		\end{column}
+		\begin{column}{0.42\textwidth}
+			\centering
+			\vspace{0.3cm}
+			\includegraphics[width=\textwidth]{gestionnaire.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{3.2 L'authentification à deux facteurs (2FA)}
+	L'authentification à deux facteurs est une méthode qui renforce la sécurité
+	d'un compte en demandant deux éléments différents pour vérifier l'identité
+	de l'utilisateur.
+	
+	\begin{itemize}
+		\item Quelque chose que l'on connaît : le mot de passe.
+		\item Quelque chose que l'on possède : un téléphone ou une clé de sécurité.
+	\end{itemize}
+	
+	\vspace{0.2cm}
+	\begin{columns}[c]
+		\begin{column}{0.5\textwidth}
+			\begin{exampleblock}{Exemple}
+				Après avoir saisi son mot de passe, l'utilisateur doit entrer un code
+				de vérification généré par une application d'authentification.
+			\end{exampleblock}
+		\end{column}
+		\begin{column}{0.46\textwidth}
+			\centering
+			\includegraphics[width=\textwidth]{deux_facteurs.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{3.3 Le stockage sécurisé et le chiffrement}
+	Les mots de passe doivent être protégés contre les accès non autorisés.
+	
+	\begin{block}{Le stockage sécurisé}
+		Les mots de passe ne doivent jamais être enregistrés directement en
+		texte clair dans une base de données.
+	\end{block}
+	
+	\begin{columns}[T]
+		\begin{column}{0.52\textwidth}
+			\begin{itemize}
+				\item Le chiffrement transforme les données en un format illisible
+				sans la clé appropriée.
+				\item Le hachage transforme le mot de passe en une empreinte
+				numérique difficile à inverser.
+				\item Des algorithmes comme Argon2id et bcrypt permettent de
+				protéger les mots de passe.
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.46\textwidth}
+			\centering
+			\includegraphics[width=\textwidth,height=2.3cm,keepaspectratio]{hachage.png}
+			
+			\vspace{0.1cm}
+			\includegraphics[width=\textwidth,height=1.9cm,keepaspectratio]{chiffrement.png}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{Résumé de l'axe 3}
+	\begin{columns}[T]
+		\begin{column}{0.62\textwidth}
+			\begin{block}{Synthèse}
+				La protection des mots de passe repose sur l'utilisation de
+				gestionnaires, l'authentification à deux facteurs et le stockage
+				sécurisé.
+			\end{block}
+			
+			\begin{itemize}
+				\item Les gestionnaires facilitent la gestion des mots de passe.
+				\item La 2FA renforce la sécurité des comptes.
+				\item Le stockage sécurisé protège les informations sensibles.
+			\end{itemize}
+		\end{column}
+		\begin{column}{0.34\textwidth}
+			\centering
+			\includegraphics[width=\textwidth,height=4.3cm,keepaspectratio]{bouclier_cadenas.png}
+		\end{column}
+	\end{columns}
+	
+	\vspace{0.2cm}
+	\centering
+	\textbf{La protection des mots de passe est essentielle pour garantir
+		notre sécurité numérique.}
 \end{frame}
