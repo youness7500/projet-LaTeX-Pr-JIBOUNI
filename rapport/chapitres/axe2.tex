@@ -1,4 +1,543 @@
+\chapter{Axe 2 : Les caractéristiques d’un mot de passe sécurisé}
 
-\chapter{Axe 2 : Les caractéristiques d'un mot de passe sécurisé}
+\section{Introduction}
 
-...
+Dans un monde caractérisé par une transformation numérique
+accélérée, les mots de passe occupent une place fondamentale
+dans la protection des informations personnelles et
+professionnelles. Chaque jour, des millions d'utilisateurs
+se connectent à des plateformes numériques, des réseaux
+sociaux, des applications bancaires, des espaces éducatifs
+et des systèmes informatiques professionnels.
+
+Dans la majorité de ces situations, le mot de passe constitue
+le premier mécanisme de contrôle permettant de vérifier
+l'identité d'un utilisateur et de limiter les accès non
+autorisés aux ressources numériques.
+
+Toutefois, l'efficacité de cette protection dépend
+directement de la qualité du mot de passe choisi. Un mot
+de passe court, prévisible ou fréquemment utilisé peut
+faciliter les tentatives de piratage. À l'inverse, une
+combinaison suffisamment longue, imprévisible et unique
+permet de renforcer considérablement la sécurité d'un compte.
+
+La création d'un mot de passe sécurisé ne consiste donc
+pas simplement à mélanger différentes catégories de
+caractères. Elle repose sur plusieurs principes techniques
+et organisationnels qui doivent être respectés afin
+d'assurer une protection efficace.
+
+Cet axe présente les principales caractéristiques d'un
+mot de passe robuste, en étudiant particulièrement sa
+longueur, sa complexité, son imprévisibilité, les risques
+liés aux mots de passe faibles ainsi que les bonnes
+pratiques permettant de renforcer leur sécurité.
+
+
+\section{La longueur du mot de passe}
+
+\subsection{Définition et importance}
+
+La longueur correspond au nombre total de caractères
+composant un mot de passe. Elle représente l'un des
+facteurs les plus importants dans l'évaluation de sa
+résistance face aux tentatives de découverte.
+
+En général, plus un mot de passe est long, plus le nombre
+de combinaisons possibles augmente. Cette augmentation
+rend les recherches automatisées plus difficiles,
+notamment dans le cadre des attaques par force brute.
+
+Un mot de passe composé de quelques caractères possède
+un espace de recherche relativement limité. En revanche,
+l'augmentation de sa longueur entraîne une croissance
+importante du nombre de combinaisons potentielles.
+
+Il est donc préférable de privilégier des mots de passe
+longs plutôt que de se limiter à des combinaisons courtes
+et difficiles à mémoriser.
+
+Selon les recommandations du NIST, lorsqu'un mot de passe
+constitue le seul facteur d'authentification, une longueur
+minimale de 15 caractères est recommandée.
+
+\subsection{Relation entre longueur et espace de recherche}
+
+L'espace de recherche représente l'ensemble des
+combinaisons possibles pouvant constituer un mot de passe.
+
+Dans un modèle théorique simplifié, si chaque caractère
+peut être sélectionné parmi un ensemble de $N$ possibilités
+et que le mot de passe possède une longueur de $L$
+caractères, le nombre total de combinaisons est donné par :
+
+\[
+S=N^L
+\]
+
+Avec :
+
+\begin{itemize}
+	\item $S$ : nombre total de combinaisons possibles ;
+	\item $N$ : nombre de caractères disponibles ;
+	\item $L$ : longueur du mot de passe.
+\end{itemize}
+
+Cette formule montre que l'augmentation de la longueur
+peut entraîner une croissance exponentielle de l'espace
+de recherche, sous les hypothèses du modèle.
+
+Il faut cependant préciser que cette représentation
+suppose une sélection indépendante et uniforme des
+caractères. Dans la réalité, les utilisateurs choisissent
+souvent des mots ou des structures prévisibles, ce qui
+diminue la sécurité effective du mot de passe.
+
+\subsection{La phrase de passe}
+
+Une phrase de passe est une combinaison de plusieurs
+mots permettant de former une expression relativement
+longue et facile à mémoriser.
+
+Elle constitue une alternative intéressante aux mots
+de passe courts, car elle permet d'augmenter la longueur
+sans rendre nécessairement la mémorisation difficile.
+
+Une phrase de passe efficace doit respecter plusieurs
+critères :
+
+\begin{itemize}
+	\item Être suffisamment longue ;
+	\item Éviter les expressions célèbres ou courantes ;
+	\item Ne pas contenir d'informations personnelles ;
+	\item Être différente pour chaque compte ;
+	\item Présenter une structure difficile à anticiper.
+\end{itemize}
+
+Ainsi, une phrase de passe longue et imprévisible peut
+représenter une solution efficace pour concilier sécurité
+et facilité d'utilisation.
+
+
+\section{La complexité et l'imprévisibilité}
+
+\subsection{Comprendre la complexité}
+
+La complexité désigne la diversité des caractères utilisés
+dans la composition d'un mot de passe.
+
+Les caractères peuvent appartenir à différentes catégories :
+
+\begin{itemize}
+	\item Lettres minuscules : de a à z ;
+	\item Lettres majuscules : de A à Z ;
+	\item Chiffres : de 0 à 9 ;
+	\item Caractères spéciaux : symboles tels que @, \#,
+	!, \%, \& et autres ;
+	\item Espaces, lorsque le système les accepte.
+\end{itemize}
+
+La combinaison de ces différentes catégories permet
+d'augmenter le nombre de possibilités disponibles.
+
+Cependant, la présence de plusieurs catégories de
+caractères ne garantit pas automatiquement la sécurité.
+Un mot de passe peut contenir des majuscules, des chiffres
+et des symboles tout en restant prévisible.
+
+La sécurité dépend donc également de la manière dont
+les caractères sont organisés et choisis.
+
+\subsection{L'imprévisibilité}
+
+L'imprévisibilité représente la difficulté de deviner
+un mot de passe à partir des habitudes ou des informations
+connues concernant son utilisateur.
+
+Certaines informations personnelles peuvent être
+facilement accessibles, notamment à travers les réseaux
+sociaux ou les publications publiques.
+
+Par conséquent, il est fortement déconseillé d'utiliser :
+
+\begin{itemize}
+	\item Le prénom ou le nom de l'utilisateur ;
+	\item Une date de naissance ;
+	\item Un numéro de téléphone ;
+	\item Le nom d'un membre de la famille ;
+	\item Une expression très connue ;
+	\item Une succession prévisible de caractères.
+\end{itemize}
+
+Un mot de passe robuste doit être choisi de manière
+indépendante des informations personnelles de son
+propriétaire.
+
+\subsection{Le rôle de l'entropie}
+
+En cybersécurité, l'entropie est une notion mathématique
+permettant de mesurer le degré d'incertitude associé
+à un mot de passe.
+
+Elle est généralement exprimée en bits. Dans un modèle
+simplifié où chaque caractère est sélectionné
+indépendamment et uniformément parmi $N$ possibilités,
+l'entropie théorique d'un mot de passe de longueur $L$
+est donnée par :
+
+\[
+H=L\log_2(N)
+\]
+
+Où :
+
+\begin{itemize}
+	\item $H$ représente l'entropie en bits ;
+	\item $L$ représente la longueur du mot de passe ;
+	\item $N$ représente le nombre de possibilités
+	pour chaque caractère.
+\end{itemize}
+
+Une entropie élevée correspond généralement à un
+espace de recherche plus important.
+
+Cependant, cette formule reste un modèle théorique.
+Un mot de passe construit à partir de mots courants,
+de dates ou de structures prévisibles peut présenter
+une entropie réelle inférieure à son entropie théorique.
+
+Ainsi, la longueur et l'imprévisibilité doivent être
+considérées comme deux caractéristiques complémentaires.
+
+
+\section{Les mots de passe faibles et prévisibles}
+
+\subsection{Définition}
+
+Un mot de passe faible est une combinaison de caractères
+qui peut être facilement devinée ou compromise à la suite
+d'une tentative d'accès non autorisée.
+
+Sa faiblesse peut provenir de plusieurs facteurs :
+une longueur insuffisante, une structure trop simple,
+l'utilisation d'informations personnelles ou la
+réutilisation d'une même combinaison sur plusieurs
+plateformes.
+
+Les mots de passe faibles constituent une vulnérabilité
+importante, car ils facilitent les tentatives d'accès
+aux comptes numériques.
+
+\subsection{Les principales causes de faiblesse}
+
+Plusieurs comportements peuvent diminuer la sécurité
+d'un mot de passe :
+
+\begin{itemize}
+	
+	\item \textbf{La simplicité :}
+	utilisation de combinaisons très courantes ou faciles
+	à deviner.
+	
+	\item \textbf{La prévisibilité :}
+	choix de séquences logiques ou de structures habituelles.
+	
+	\item \textbf{Les informations personnelles :}
+	utilisation de données accessibles publiquement.
+	
+	\item \textbf{La réutilisation :}
+	emploi du même mot de passe sur plusieurs services.
+	
+	\item \textbf{La faible longueur :}
+	utilisation d'un nombre insuffisant de caractères.
+	
+\end{itemize}
+
+Ces comportements peuvent rendre les comptes plus
+vulnérables aux attaques informatiques.
+
+\subsection{Les conséquences de l'utilisation de mots de passe faibles}
+
+L'utilisation de mots de passe insuffisamment sécurisés
+peut entraîner plusieurs conséquences :
+
+\begin{itemize}
+	
+	\item \textbf{Le piratage des comptes :}
+	un individu malveillant peut accéder à un compte sans
+	autorisation.
+	
+	\item \textbf{Le vol de données personnelles :}
+	des informations confidentielles peuvent être consultées
+	ou récupérées.
+	
+	\item \textbf{L'usurpation d'identité :}
+	un compte compromis peut être utilisé pour se faire
+	passer pour son propriétaire.
+	
+	\item \textbf{Les pertes financières :}
+	certains comptes donnent accès à des services ou à des
+	informations financières.
+	
+	\item \textbf{La propagation des attaques :}
+	la réutilisation d'un mot de passe peut faciliter la
+	compromission de plusieurs comptes.
+\end{itemize}
+
+\subsection{Comparaison entre les mots de passe faibles et robustes}
+
+Le tableau suivant présente une comparaison des
+principales caractéristiques des deux catégories.
+
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.6}
+	\small
+	
+	\begin{tabular}{|p{3cm}|p{4.5cm}|p{4.5cm}|}
+		\hline
+		\textbf{Critères} &
+		\textbf{Mot de passe faible} &
+		\textbf{Mot de passe robuste} \\
+		\hline
+		
+		Longueur &
+		Généralement courte &
+		Suffisamment longue \\
+		\hline
+		
+		Prévisibilité &
+		Facile à anticiper &
+		Difficile à anticiper \\
+		\hline
+		
+		Informations personnelles &
+		Peut en contenir &
+		À éviter \\
+		\hline
+		
+		Unicité &
+		Souvent réutilisé &
+		Unique pour chaque compte \\
+		\hline
+		
+		Résistance aux attaques &
+		Faible &
+		Plus élevée \\
+		\hline
+		
+		Protection des données &
+		Insuffisante &
+		Renforcée \\
+		\hline
+		
+	\end{tabular}
+	
+	\caption{Comparaison des caractéristiques des mots de passe}
+\end{table}
+
+Cette comparaison démontre que la sécurité d'un mot
+de passe ne dépend pas d'un seul critère, mais de
+l'association de plusieurs caractéristiques.
+
+
+\section{Les bonnes pratiques de création}
+
+\subsection{Privilégier les mots de passe longs}
+
+La première règle consiste à choisir des mots de passe
+suffisamment longs et difficiles à anticiper.
+
+Une phrase de passe longue et imprévisible constitue
+souvent une solution intéressante, car elle permet
+de renforcer la sécurité tout en facilitant la
+mémorisation.
+
+\subsection{Utiliser un mot de passe unique}
+
+L'unicité représente un principe fondamental de la
+sécurité des comptes numériques.
+
+L'utilisation du même mot de passe sur plusieurs
+plateformes crée un risque important. En effet,
+lorsqu'un service subit une fuite de données, les
+autres comptes utilisant la même combinaison peuvent
+également devenir vulnérables.
+
+Il est donc recommandé de créer un mot de passe
+différent pour chaque compte.
+
+\subsection{Éviter les informations personnelles}
+
+Les informations personnelles ne doivent pas être
+utilisées comme base principale d'un mot de passe.
+
+Les noms, les dates de naissance et les numéros de
+téléphone peuvent parfois être accessibles publiquement.
+
+Un mot de passe doit donc être conçu indépendamment
+des informations personnelles de son propriétaire.
+
+\subsection{Utiliser un gestionnaire de mots de passe}
+
+Les gestionnaires de mots de passe sont des outils
+informatiques permettant de générer, d'enregistrer
+et d'organiser les identifiants de manière sécurisée.
+
+Ils présentent plusieurs avantages :
+
+\begin{itemize}
+	\item Générer des mots de passe longs et aléatoires ;
+	\item Conserver des mots de passe différents ;
+	\item Réduire les risques liés à la réutilisation ;
+	\item Faciliter la gestion de nombreux comptes ;
+	\item Limiter la nécessité de mémoriser toutes
+	les combinaisons.
+\end{itemize}
+
+Cependant, il est nécessaire de choisir une solution
+fiable et de protéger correctement le mot de passe
+principal donnant accès au gestionnaire.
+
+\subsection{Adopter une bonne gestion dans le temps}
+
+La sécurité ne concerne pas uniquement la création
+du mot de passe. Elle concerne également sa conservation
+et son utilisation quotidienne.
+
+Les principales recommandations sont :
+
+\begin{itemize}
+	\item Ne jamais communiquer son mot de passe à
+	une personne non autorisée ;
+	\item Éviter de l'enregistrer sur des appareils
+	publics ou non sécurisés ;
+	\item Ne pas le partager par des moyens de
+	communication non protégés ;
+	\item Le modifier rapidement lorsqu'une
+	compromission est suspectée ou confirmée ;
+	\item Activer l'authentification multifacteur
+	lorsque cette option est disponible.
+\end{itemize}
+
+Il convient également de préciser que le changement
+périodique obligatoire des mots de passe n'est pas
+systématiquement recommandé par les approches modernes.
+Il est préférable de les modifier lorsqu'ils sont
+compromis ou lorsqu'un risque particulier est identifié.
+
+
+\section{Les facteurs complémentaires de sécurité}
+
+\subsection{L'authentification multifacteur}
+
+Même un mot de passe robuste ne garantit pas une
+protection absolue. Il peut être volé à la suite
+d'une attaque de phishing ou d'une fuite de données.
+
+L'authentification multifacteur, appelée MFA
+(Multi-Factor Authentication), consiste à demander
+plusieurs éléments de vérification avant d'autoriser
+l'accès à un compte.
+
+Ces éléments peuvent appartenir à différentes catégories :
+
+\begin{itemize}
+	\item \textbf{Ce que l'utilisateur connaît :}
+	un mot de passe ou un code secret ;
+	
+	\item \textbf{Ce que l'utilisateur possède :}
+	un téléphone ou une clé de sécurité ;
+	
+	\item \textbf{Ce que l'utilisateur est :}
+	une caractéristique biométrique, comme une
+	empreinte digitale.
+\end{itemize}
+
+Cette méthode renforce la protection des comptes,
+car la connaissance du seul mot de passe ne suffit
+plus nécessairement pour obtenir un accès.
+
+\subsection{La protection contre les fuites de données}
+
+Les fuites de données constituent une menace importante
+pour la sécurité des identifiants.
+
+Elles peuvent survenir lorsqu'une plateforme subit
+une intrusion informatique ou présente une vulnérabilité
+permettant l'exposition d'informations confidentielles.
+
+Pour limiter les conséquences de ces incidents,
+les utilisateurs doivent :
+
+\begin{itemize}
+	\item Utiliser des mots de passe différents ;
+	\item Activer les notifications de sécurité ;
+	\item Vérifier les alertes relatives aux comptes ;
+	\item Modifier rapidement les identifiants concernés ;
+	\item Activer l'authentification multifacteur.
+\end{itemize}
+
+L'unicité des mots de passe joue ici un rôle essentiel,
+car elle limite la propagation d'une compromission
+d'un service vers les autres comptes.
+
+\subsection{La sensibilisation des utilisateurs}
+
+La sécurité informatique dépend non seulement des
+technologies utilisées, mais également du comportement
+des utilisateurs.
+
+Une personne qui possède un mot de passe robuste,
+mais qui le communique à une personne malveillante
+ou qui le saisit sur un site frauduleux, peut
+compromettre la sécurité de son compte.
+
+La sensibilisation doit donc porter sur :
+
+\begin{itemize}
+	\item La reconnaissance des messages suspects ;
+	\item La vérification de l'authenticité des sites web ;
+	\item La protection des informations confidentielles ;
+	\item L'utilisation responsable des appareils numériques ;
+	\item L'adoption de bonnes habitudes de cybersécurité.
+\end{itemize}
+
+La formation et la sensibilisation constituent ainsi
+des éléments essentiels d'une stratégie globale de
+protection des identités numériques.
+
+
+\section{Conclusion de l'axe}
+
+À travers cet axe, nous avons constaté que la sécurité
+d'un mot de passe repose sur plusieurs caractéristiques
+complémentaires. La longueur, l'imprévisibilité et
+l'unicité représentent les principaux éléments permettant
+de renforcer sa résistance face aux tentatives d'accès
+non autorisées.
+
+Nous avons également montré que les mots de passe
+faibles et prévisibles constituent une source importante
+de vulnérabilité, particulièrement lorsqu'ils sont
+réutilisés sur plusieurs plateformes ou construits
+à partir d'informations personnelles.
+
+Par ailleurs, les gestionnaires de mots de passe et
+l'authentification multifacteur permettent de renforcer
+davantage la protection des comptes numériques.
+
+En définitive, la création d'un mot de passe robuste
+ne doit pas être considérée comme une simple formalité
+technique, mais comme une responsabilité essentielle
+dans la protection des données personnelles et
+professionnelles.
+
+Dans un monde de plus en plus connecté, l'adoption
+de bonnes pratiques en matière de gestion des mots
+de passe constitue une étape indispensable vers
+une meilleure cybersécurité.
+
+
+
