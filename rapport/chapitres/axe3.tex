@@ -1,4 +1,450 @@
-
 \chapter{Axe 3 : Les techniques de protection et de gestion des mots de passe}
 
-...
+\section{Introduction}
+
+Dans un environnement numérique où les utilisateurs possèdent de nombreux comptes en ligne, la protection des mots de passe représente un enjeu essentiel de cybersécurité.
+
+En effet, les mots de passe permettent de protéger l'accès aux informations personnelles, aux services bancaires, aux réseaux sociaux et aux plateformes professionnelles. Cependant, même un mot de passe robuste peut devenir vulnérable s'il est mal conservé, réutilisé sur plusieurs plateformes ou exposé à des personnes non autorisées.
+
+Pour renforcer la sécurité des comptes, plusieurs techniques de protection et de gestion ont été développées. Elles permettent de limiter les risques liés au vol, à la perte ou à la compromission des identifiants.
+
+Parmi les principales solutions, on trouve les gestionnaires de mots de passe, l'authentification à deux facteurs ainsi que les mécanismes de stockage sécurisé et de chiffrement.
+
+Cet axe présente ces différentes techniques, leur fonctionnement, leurs avantages et leurs limites, afin de comprendre leur importance dans la protection des comptes numériques.
+
+\section{L'utilisation des gestionnaires de mots de passe}
+
+\subsection{Définition et principe de fonctionnement}
+
+Un gestionnaire de mots de passe est un logiciel ou une application permettant de stocker, organiser et gérer les identifiants de connexion d'un utilisateur dans un espace sécurisé.
+
+Il permet de conserver plusieurs mots de passe sans avoir besoin de les mémoriser individuellement. L'utilisateur doit généralement retenir un seul mot de passe principal, appelé mot de passe maître, qui permet d'accéder à son coffre-fort numérique.
+
+La plupart des gestionnaires de mots de passe utilisent des mécanismes de chiffrement afin de protéger les informations enregistrées contre les accès non autorisés.
+
+Ces outils peuvent également générer automatiquement des mots de passe longs, complexes et différents pour chaque compte.
+
+\subsection{Les principales fonctionnalités}
+
+Les gestionnaires de mots de passe proposent plusieurs fonctionnalités destinées à améliorer la sécurité et à faciliter l'utilisation des comptes numériques.
+
+\begin{itemize}
+	
+	\item \textbf{Le stockage sécurisé :}
+	ils permettent de conserver les noms d'utilisateur et les mots de passe dans un espace protégé.
+	
+	\item \textbf{La génération automatique :}
+	ils peuvent créer des mots de passe longs et difficiles à deviner.
+	
+	\item \textbf{Le remplissage automatique :}
+	ils facilitent la connexion aux sites web et aux applications en remplissant automatiquement les informations nécessaires.
+	
+	\item \textbf{La synchronisation :}
+	certains gestionnaires permettent de retrouver les mots de passe sur plusieurs appareils.
+	
+	\item \textbf{La détection des faiblesses :}
+	certains outils signalent les mots de passe faibles, réutilisés ou associés à des fuites de données connues.
+	
+\end{itemize}
+
+Ces fonctionnalités permettent de réduire les erreurs humaines et d'améliorer la gestion quotidienne des identifiants.
+
+\subsection{Les avantages des gestionnaires de mots de passe}
+
+L'utilisation d'un gestionnaire de mots de passe présente plusieurs avantages importants :
+
+\begin{itemize}
+	
+	\item \textbf{Une meilleure sécurité :}
+	il encourage l'utilisation de mots de passe longs et différents pour chaque compte.
+	
+	\item \textbf{Une mémorisation simplifiée :}
+	l'utilisateur n'a plus besoin de retenir tous ses mots de passe.
+	
+	\item \textbf{La réduction de la réutilisation :}
+	chaque service peut posséder un mot de passe unique.
+	
+	\item \textbf{Un gain de temps :}
+	le remplissage automatique facilite les connexions.
+	
+	\item \textbf{Une meilleure organisation :}
+	les identifiants peuvent être classés et retrouvés facilement.
+	
+\end{itemize}
+
+Ainsi, les gestionnaires de mots de passe constituent une solution pratique pour améliorer la sécurité des comptes numériques.
+
+\subsection{Les limites et les précautions à prendre}
+
+Malgré leurs avantages, les gestionnaires de mots de passe présentent certaines limites.
+
+Le mot de passe maître représente un élément particulièrement important, car il donne accès à l'ensemble des informations enregistrées. S'il est découvert ou compromis, plusieurs comptes peuvent être exposés.
+
+De plus, la perte de l'accès au gestionnaire peut entraîner des difficultés pour récupérer les identifiants.
+
+Pour utiliser ces outils correctement, il est recommandé de respecter les précautions suivantes :
+
+\begin{itemize}
+	
+	\item Choisir un mot de passe maître long et difficile à deviner.
+	\item Activer l'authentification à deux facteurs lorsque cette option est disponible.
+	\item Maintenir le logiciel à jour.
+	\item Utiliser uniquement des applications provenant de sources fiables.
+	\item Protéger les appareils utilisés pour accéder au gestionnaire.
+	\item Conserver les informations de récupération dans un endroit sûr.
+	
+\end{itemize}
+
+\subsection{Exemples de gestionnaires de mots de passe}
+
+Il existe plusieurs gestionnaires de mots de passe proposant des fonctionnalités de protection et de gestion des identifiants.
+
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.5}
+	\small
+	
+	\begin{tabular}{|p{3cm}|p{5cm}|p{5cm}|}
+		\hline
+		\textbf{Gestionnaire} &
+		\textbf{Caractéristiques} &
+		\textbf{Utilisation} \\
+		\hline
+		
+		Bitwarden &
+		Stockage sécurisé, génération de mots de passe et synchronisation. &
+		Gestion des identifiants sur plusieurs appareils. \\
+		\hline
+		
+		KeePass &
+		Gestion locale des mots de passe dans une base de données protégée. &
+		Conservation des identifiants dans un fichier sécurisé. \\
+		\hline
+		
+		1Password &
+		Coffre-fort numérique, organisation des identifiants et outils de sécurité. &
+		Gestion centralisée des comptes personnels et professionnels. \\
+		\hline
+		
+	\end{tabular}
+	
+	\caption{Exemples de gestionnaires de mots de passe}
+\end{table}
+
+\section{L'authentification à deux facteurs (2FA)}
+
+\subsection{Définition et principe}
+
+L'authentification à deux facteurs, également appelée 2FA (Two-Factor Authentication), est une méthode de sécurité qui consiste à demander deux éléments de vérification différents pour confirmer l'identité d'un utilisateur.
+
+Contrairement à une authentification classique qui repose uniquement sur un mot de passe, cette méthode ajoute une deuxième étape de vérification.
+
+Ainsi, même si un individu malveillant découvre le mot de passe d'un utilisateur, il peut être empêché d'accéder à son compte s'il ne possède pas le deuxième facteur d'authentification.
+
+Cette technique permet donc de renforcer considérablement la protection des comptes numériques.
+
+\subsection{Les différents facteurs d'authentification}
+
+L'authentification repose généralement sur trois grandes catégories de facteurs :
+
+\begin{itemize}
+	
+	\item \textbf{Ce que l'utilisateur connaît :}
+	il s'agit d'une information que seul l'utilisateur est censé connaître, comme un mot de passe ou un code PIN.
+	
+	\item \textbf{Ce que l'utilisateur possède :}
+	il s'agit d'un objet ou d'un appareil personnel, comme un téléphone portable ou une clé de sécurité physique.
+	
+	\item \textbf{Ce que l'utilisateur est :}
+	il s'agit d'une caractéristique biométrique, comme une empreinte digitale ou la reconnaissance faciale.
+	
+\end{itemize}
+
+Pour être considérée comme une authentification à deux facteurs, la méthode doit combiner deux catégories différentes.
+
+\subsection{Les principales méthodes de vérification}
+
+Il existe plusieurs méthodes permettant de mettre en place une authentification à deux facteurs.
+
+\subsubsection{Les codes envoyés par SMS}
+
+Cette méthode consiste à envoyer un code temporaire par SMS au numéro de téléphone associé au compte.
+
+Après avoir saisi son mot de passe, l'utilisateur reçoit un code qu'il doit entrer pour terminer la connexion.
+
+Cette solution est simple à utiliser et ne nécessite généralement pas l'installation d'une application supplémentaire.
+
+Cependant, elle présente certaines limites, notamment les risques liés au détournement du numéro de téléphone ou au remplacement frauduleux de la carte SIM.
+
+\subsubsection{Les applications d'authentification}
+
+Les applications d'authentification génèrent des codes temporaires directement sur le téléphone de l'utilisateur.
+
+Ces codes changent régulièrement et permettent de confirmer l'identité de la personne lors de la connexion.
+
+Cette méthode ne dépend généralement pas de la réception d'un SMS et offre une protection plus intéressante contre certaines attaques.
+
+\subsubsection{Les clés de sécurité physiques}
+
+Une clé de sécurité physique est un dispositif électronique utilisé pour confirmer l'identité d'un utilisateur.
+
+Elle doit généralement être connectée à l'appareil ou approchée de celui-ci pour autoriser l'accès au compte.
+
+Certaines clés utilisent des standards comme FIDO2 et WebAuthn, qui permettent de renforcer la protection contre les tentatives de phishing.
+
+\subsection{Les avantages et les limites de la 2FA}
+
+L'authentification à deux facteurs présente plusieurs avantages :
+
+\begin{itemize}
+	
+	\item Elle ajoute une protection supplémentaire aux comptes.
+	\item Elle réduit les risques d'accès non autorisé.
+	\item Elle limite les conséquences du vol d'un mot de passe.
+	\item Elle améliore la sécurité des services sensibles.
+	\item Elle peut être utilisée sur les réseaux sociaux, les services bancaires et les plateformes professionnelles.
+	
+\end{itemize}
+
+Cependant, cette méthode présente également quelques limites :
+
+\begin{itemize}
+	
+	\item La perte du téléphone ou de la clé de sécurité peut compliquer l'accès au compte.
+	\item Certaines méthodes, notamment les SMS, peuvent être vulnérables à des attaques spécifiques.
+	\item L'utilisateur doit conserver ses codes de récupération dans un endroit sûr.
+	\item La mise en place de cette méthode peut nécessiter quelques étapes supplémentaires lors de la connexion.
+	
+\end{itemize}
+
+Il est donc important de choisir une méthode adaptée au niveau de sécurité recherché et de prévoir une solution de récupération.
+
+\subsection{Comparaison entre l'authentification classique et la 2FA}
+
+Le tableau suivant présente les principales différences entre une authentification classique et une authentification à deux facteurs.
+
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.6}
+	\small
+	
+	\begin{tabular}{|p{3.2cm}|p{5cm}|p{5cm}|}
+		\hline
+		\textbf{Critères} &
+		\textbf{Authentification classique} &
+		\textbf{Authentification à deux facteurs} \\
+		\hline
+		
+		Nombre de vérifications &
+		Une seule vérification &
+		Deux vérifications différentes \\
+		\hline
+		
+		Éléments utilisés &
+		Généralement un mot de passe &
+		Un mot de passe et un deuxième facteur \\
+		\hline
+		
+		Niveau de protection &
+		Dépend principalement du mot de passe &
+		Protection renforcée \\
+		\hline
+		
+		Risque en cas de vol du mot de passe &
+		Risque élevé d'accès non autorisé &
+		Accès plus difficile sans le deuxième facteur \\
+		\hline
+		
+		Facilité de connexion &
+		Connexion généralement plus rapide &
+		Une étape supplémentaire est nécessaire \\
+		\hline
+		
+	\end{tabular}
+	
+	\caption{Comparaison des méthodes d'authentification}
+\end{table}
+
+\section{Le stockage sécurisé et le chiffrement des mots de passe}
+
+\subsection{Définition et importance du stockage sécurisé}
+
+Le stockage sécurisé des mots de passe désigne l'ensemble des techniques utilisées pour protéger les identifiants enregistrés dans un système informatique.
+
+Lorsqu'un utilisateur crée un compte sur une plateforme, son mot de passe doit être conservé de manière à empêcher sa lecture directe par des personnes non autorisées.
+
+Cette protection est particulièrement importante pour les bases de données qui contiennent les informations de nombreux utilisateurs.
+
+Un stockage insuffisamment sécurisé peut entraîner la divulgation de milliers de mots de passe en cas de piratage.
+
+\subsection{Les risques liés au stockage non sécurisé}
+
+Le stockage des mots de passe en texte clair constitue une pratique dangereuse.
+
+En effet, si une personne malveillante parvient à accéder à une base de données contenant des mots de passe non protégés, elle peut consulter directement les identifiants des utilisateurs.
+
+Cette situation peut entraîner plusieurs conséquences :
+
+\begin{itemize}
+	
+	\item \textbf{Le vol des identifiants :}
+	les mots de passe peuvent être récupérés et utilisés pour accéder aux comptes.
+	
+	\item \textbf{L'accès non autorisé :}
+	des personnes malveillantes peuvent se connecter aux services concernés.
+	
+	\item \textbf{La compromission de plusieurs comptes :}
+	si les utilisateurs réutilisent leurs mots de passe, d'autres plateformes peuvent également être exposées.
+	
+	\item \textbf{La divulgation d'informations personnelles :}
+	les données privées et confidentielles peuvent être consultées ou exploitées.
+	
+\end{itemize}
+
+Pour éviter ces risques, les systèmes informatiques doivent utiliser des mécanismes adaptés de protection des mots de passe.
+
+\subsection{Le chiffrement des données}
+
+Le chiffrement est une technique de sécurité qui consiste à transformer des informations lisibles en données illisibles à l'aide d'un mécanisme cryptographique.
+
+Cette transformation permet de protéger les informations contre les personnes qui ne possèdent pas l'autorisation ou la clé nécessaire pour les consulter.
+
+Le chiffrement est notamment utilisé pour protéger les communications sur Internet, les fichiers confidentiels et les coffres-forts des gestionnaires de mots de passe.
+
+Il est important de distinguer le chiffrement du stockage des mots de passe dans une base de données : pour vérifier un mot de passe utilisateur, les systèmes doivent généralement privilégier une fonction de hachage adaptée plutôt qu'un chiffrement réversible.
+
+\subsection{Le hachage des mots de passe}
+
+Le hachage est un mécanisme cryptographique qui transforme une information en une valeur de longueur déterminée, appelée empreinte ou hash.
+
+Contrairement au chiffrement classique, le hachage est conçu pour fonctionner dans un seul sens. Il ne permet pas de retrouver directement le mot de passe original à partir de son empreinte.
+
+Lorsqu'un utilisateur crée un compte, le système enregistre généralement l'empreinte de son mot de passe plutôt que le mot de passe lui-même.
+
+Lors d'une nouvelle connexion, le système vérifie le mot de passe fourni en utilisant le même mécanisme de hachage et compare le résultat à la valeur enregistrée.
+
+Cette méthode permet de limiter les risques liés à la divulgation des bases de données.
+
+\subsection{Le rôle du Salt}
+
+Le Salt est une valeur aléatoire ajoutée au mot de passe avant son traitement par une fonction de hachage.
+
+Son objectif est de rendre les empreintes plus difficiles à comparer et à exploiter lors d'une attaque.
+
+En effet, deux utilisateurs peuvent choisir le même mot de passe. Sans Salt, leurs empreintes peuvent être identiques lorsque le même algorithme est utilisé.
+
+L'ajout d'un Salt différent pour chaque mot de passe permet d'obtenir des empreintes distinctes, même lorsque les mots de passe sont identiques.
+
+Cette technique renforce donc la protection des mots de passe enregistrés dans les bases de données.
+
+\subsection{Les algorithmes utilisés pour protéger les mots de passe}
+
+Il existe plusieurs algorithmes spécialement conçus pour le stockage sécurisé des mots de passe.
+
+Parmi les plus connus, on trouve :
+
+\begin{itemize}
+	
+	\item \textbf{Argon2id :}
+	un algorithme moderne conçu pour résister aux attaques utilisant du matériel spécialisé. Il permet notamment de régler la consommation de mémoire et le temps de calcul.
+	
+	\item \textbf{bcrypt :}
+	un algorithme largement utilisé pour le hachage des mots de passe. Il permet d'augmenter le coût de calcul nécessaire pour tester différentes combinaisons.
+	
+	\item \textbf{scrypt :}
+	un algorithme conçu pour nécessiter une quantité importante de mémoire, ce qui rend certaines attaques automatisées plus coûteuses.
+	
+\end{itemize}
+
+Le choix de l'algorithme dépend des besoins du système, de ses ressources et des recommandations de sécurité actuelles.
+
+\subsection{Différence entre chiffrement et hachage}
+
+Le chiffrement et le hachage sont deux mécanismes cryptographiques qui jouent des rôles différents dans la sécurité informatique.
+
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.6}
+	\small
+	
+	\begin{tabular}{|p{3.2cm}|p{5cm}|p{5cm}|}
+		\hline
+		\textbf{Critères} &
+		\textbf{Chiffrement} &
+		\textbf{Hachage} \\
+		\hline
+		
+		Principe &
+		Transformation des données à l'aide d'une clé &
+		Transformation des données en une empreinte \\
+		\hline
+		
+		Fonctionnement &
+		Réversible avec la clé appropriée &
+		Conçu pour être à sens unique \\
+		\hline
+		
+		Objectif &
+		Protéger la confidentialité des données &
+		Vérifier les mots de passe sans conserver leur valeur originale \\
+		\hline
+		
+		Utilisation &
+		Protection des fichiers et des communications &
+		Stockage sécurisé des mots de passe \\
+		\hline
+		
+	\end{tabular}
+	
+	\caption{Différence entre le chiffrement et le hachage}
+\end{table}
+
+Cette distinction est essentielle : le chiffrement protège les données qui doivent pouvoir être récupérées, tandis que le hachage adapté permet de vérifier les mots de passe sans avoir besoin de conserver leur forme originale.
+
+\subsection{Les bonnes pratiques de stockage sécurisé}
+
+Pour garantir une meilleure protection des mots de passe, les systèmes informatiques doivent respecter plusieurs bonnes pratiques :
+
+\begin{itemize}
+	
+	\item Ne jamais conserver les mots de passe en texte clair.
+	\item Utiliser des algorithmes de hachage adaptés aux mots de passe, comme Argon2id, bcrypt ou scrypt.
+	\item Ajouter un Salt unique pour chaque mot de passe.
+	\item Protéger les bases de données contre les accès non autorisés.
+	\item Utiliser des connexions sécurisées, notamment HTTPS, lors de la transmission des données.
+	\item Mettre régulièrement à jour les systèmes et les mécanismes de sécurité.
+	
+\end{itemize}
+
+L'application de ces pratiques permet de réduire les risques de compromission et de renforcer la confidentialité des informations des utilisateurs.
+
+\section{Les bonnes pratiques pour une protection globale}
+
+Les différentes techniques présentées précédemment sont complémentaires. Leur utilisation combinée permet d'améliorer considérablement la sécurité des comptes numériques.
+
+Pour bénéficier d'une protection efficace, il est recommandé de :
+
+\begin{itemize}
+	
+	\item Utiliser un gestionnaire de mots de passe fiable.
+	\item Créer un mot de passe unique pour chaque compte.
+	\item Activer l'authentification à deux facteurs lorsque cela est possible.
+	\item Éviter de partager ses identifiants avec d'autres personnes.
+	\item Ne jamais enregistrer ses mots de passe dans des fichiers non protégés.
+	\item Maintenir les applications et les appareils à jour.
+	\item Être vigilant face aux messages et aux sites suspects pouvant chercher à voler les identifiants.
+	
+\end{itemize}
+
+La sécurité des mots de passe dépend donc à la fois des outils utilisés, des mécanismes techniques mis en place et du comportement des utilisateurs.
+
+\section{Conclusion de l'axe}
+
+La protection et la gestion des mots de passe constituent des éléments fondamentaux de la cybersécurité.
+
+À travers cet axe, nous avons présenté trois techniques essentielles permettant de renforcer la sécurité des comptes numériques : les gestionnaires de mots de passe, l'authentification à deux facteurs et le stockage sécurisé basé sur des mécanismes cryptographiques.
+
+Les gestionnaires facilitent la création et la conservation de mots de passe uniques. L'authentification à deux facteurs ajoute une vérification supplémentaire pour limiter les accès non autorisés. Enfin, le hachage et les autres mécanismes de protection permettent de sécuriser les mots de passe enregistrés dans les systèmes informatiques.
+
+En conclusion, aucune technique ne garantit à elle seule une sécurité absolue. C'est l'association de plusieurs méthodes de protection et l'adoption de bonnes habitudes numériques qui permettent de réduire les risques et de mieux protéger les informations personnelles.
+
