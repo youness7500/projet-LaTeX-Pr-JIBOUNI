@@ -1,4 +1,390 @@
-
 \chapter{Axe 1 : Les risques et les menaces liés aux mots de passe}
 
-...
+\section{Introduction}
+
+Le mot de passe constitue aujourd'hui l'un des principaux
+mécanismes d'authentification utilisés pour protéger l'accès
+aux comptes personnels et professionnels. Il permet de
+vérifier l'identité d'un utilisateur avant de lui donner
+accès à ses informations et à ses services numériques.
+
+Cependant, malgré son importance, le mot de passe présente
+plusieurs vulnérabilités. Les cybercriminels développent
+des techniques de plus en plus sophistiquées pour obtenir
+les identifiants des utilisateurs, contourner les systèmes
+de protection ou exploiter les erreurs humaines.
+
+Ces attaques peuvent avoir des conséquences importantes :
+vol d'informations personnelles, usurpation d'identité,
+perte de données ou accès non autorisé à des comptes sensibles.
+
+Cet axe étudie les principales menaces liées à la sécurité
+des mots de passe. Il aborde trois points complémentaires :
+le piratage des comptes, le vol et la fuite des mots de passe,
+ainsi que les attaques automatisées par force brute et par
+dictionnaire.
+
+\section{Le piratage des comptes}
+
+\subsection{Définition et enjeux}
+
+Le piratage d'un compte, également appelé
+\textit{Account Takeover}, désigne la prise de contrôle
+illégitime d'un compte numérique par une personne non
+autorisée.
+
+L'objectif de l'attaquant est généralement d'obtenir
+les identifiants de la victime afin d'accéder à ses
+informations personnelles, ses messages ou ses services
+en ligne.
+
+Cette attaque peut viser différents types de comptes :
+messageries électroniques, réseaux sociaux, plateformes
+bancaires ou comptes professionnels.
+
+\subsection{Les principales techniques d'intrusion}
+
+Les cybercriminels utilisent plusieurs méthodes pour
+récupérer les identifiants des utilisateurs.
+
+\begin{itemize}
+	\item \textbf{L'hameçonnage (\textit{Phishing}) :}
+	L'attaquant envoie un courriel, un SMS ou un message
+	frauduleux imitant un organisme de confiance afin
+	d'inciter la victime à saisir ses identifiants sur
+	un faux site Internet.
+	
+	\item \textbf{Les logiciels espions (\textit{Keyloggers}) :}
+	Ces programmes malveillants enregistrent discrètement
+	les frappes effectuées sur le clavier afin de récupérer
+	les mots de passe et de les transmettre à l'attaquant.
+	
+	\item \textbf{L'interception des communications :}
+	Sur un réseau mal sécurisé, certaines communications
+	non chiffrées peuvent être interceptées et exploitées
+	pour récupérer des informations sensibles.
+	
+	\item \textbf{L'exploitation des failles de sécurité :}
+	Les attaquants peuvent profiter des vulnérabilités
+	d'un site ou d'une application pour accéder aux comptes
+	des utilisateurs.
+\end{itemize}
+
+\subsection{Les conséquences du piratage des comptes}
+
+Le piratage d'un compte peut entraîner plusieurs
+conséquences selon la nature des informations accessibles.
+
+\begin{itemize}
+	\item Vol de données personnelles et confidentielles.
+	\item Usurpation d'identité sur les réseaux sociaux.
+	\item Accès aux informations bancaires et financières.
+	\item Envoi de messages frauduleux au nom de la victime.
+	\item Perte de contrôle du compte et difficulté à le récupérer.
+\end{itemize}
+
+\subsection{L'effet rebond}
+
+Le piratage d'une boîte de messagerie électronique
+principale est particulièrement dangereux.
+
+En effet, l'attaquant peut utiliser les procédures
+de récupération des mots de passe pour réinitialiser
+les accès à d'autres comptes associés à cette adresse
+électronique, notamment les réseaux sociaux, les services
+bancaires et les plateformes commerciales.
+
+Cette situation peut provoquer une compromission en chaîne
+de plusieurs comptes appartenant à la même personne.
+
+\begin{blocAlerte}{Risque majeur : l'effet rebond}
+	
+	La compromission d'une seule messagerie électronique
+	peut permettre à un attaquant de prendre progressivement
+	le contrôle de plusieurs autres comptes numériques.
+\end{blocAlerte}
+
+\section{Le vol et la fuite des mots de passe}
+
+\subsection{Définition et origine des fuites}
+
+Une fuite de mots de passe correspond à la divulgation
+non autorisée d'identifiants appartenant aux utilisateurs
+d'un service numérique.
+
+Elle peut survenir à la suite d'une cyberattaque contre
+une entreprise, d'une mauvaise configuration d'un serveur
+ou d'une erreur humaine.
+
+Les informations récupérées peuvent ensuite être revendues,
+partagées ou publiées sur Internet.
+
+\subsection{Les principales causes des fuites}
+
+Plusieurs situations peuvent provoquer la compromission
+des mots de passe.
+
+\begin{itemize}
+	\item \textbf{Les fuites de bases de données
+		(\textit{Data Breaches}) :}
+	Les pirates pénètrent dans les systèmes informatiques
+	d'une entreprise et récupèrent les données stockées,
+	notamment les adresses électroniques et les mots
+	de passe des utilisateurs.
+	
+	\item \textbf{Le stockage non sécurisé :}
+	Certains services stockent incorrectement les mots
+	de passe, par exemple en texte clair, sans utiliser
+	de mécanisme de hachage sécurisé.
+	
+	\item \textbf{Les erreurs de configuration :}
+	Un serveur mal configuré ou une base de données
+	accessible publiquement peut exposer des informations
+	confidentielles.
+	
+	\item \textbf{Le vol des identifiants :}
+	Les attaquants peuvent récupérer les mots de passe
+	à travers des logiciels malveillants ou des techniques
+	d'ingénierie sociale.
+\end{itemize}
+
+\subsection{Les conséquences des fuites de données}
+
+Une fuite de mots de passe peut avoir des conséquences
+importantes pour les utilisateurs et les organisations.
+
+\begin{itemize}
+	\item Divulgation des informations personnelles.
+	\item Accès non autorisé aux comptes numériques.
+	\item Usurpation d'identité.
+	\item Fraudes financières et tentatives d'escroquerie.
+	\item Compromission d'autres comptes utilisant les mêmes
+	identifiants.
+\end{itemize}
+
+\subsection{Le bourrage d'identifiants
+	(\textit{Credential Stuffing})}
+
+Le \textit{Credential Stuffing} est une technique
+automatisée qui consiste à tester des couples
+identifiant/mot de passe provenant de fuites de données
+sur plusieurs autres plateformes.
+
+Cette attaque repose principalement sur la réutilisation
+des mots de passe par les utilisateurs.
+
+Par exemple, si une personne utilise le même mot de passe
+sur un réseau social et sur sa messagerie électronique,
+la fuite du premier compte peut permettre à un attaquant
+de tenter d'accéder au second.
+
+\begin{blocInfo}{L'importance des mots de passe uniques}
+	
+	L'utilisation d'un mot de passe différent pour chaque
+	service limite les conséquences d'une fuite de données.
+	Ainsi, la compromission d'un compte ne donne pas
+	automatiquement accès aux autres comptes de l'utilisateur.
+\end{blocInfo}
+
+\section{Les attaques par force brute et par dictionnaire}
+
+\subsection{Définition des attaques automatisées}
+
+Les attaques automatisées consistent à utiliser des
+programmes informatiques capables de tester rapidement
+un grand nombre de mots de passe afin de découvrir
+celui qui permet d'accéder à un compte.
+
+Ces techniques exploitent principalement les mots
+de passe courts, simples ou prévisibles.
+
+Deux méthodes sont particulièrement répandues :
+l'attaque par force brute et l'attaque par dictionnaire.
+
+\subsection{L'attaque par force brute
+	(\textit{Brute Force})}
+
+L'attaque par force brute consiste à essayer
+systématiquement toutes les combinaisons possibles
+de caractères jusqu'à trouver le mot de passe correct.
+
+Par exemple, un programme peut tester successivement
+plusieurs combinaisons de lettres, de chiffres et
+de symboles.
+
+\textbf{Ses principales caractéristiques :}
+
+\begin{itemize}
+	\item \textbf{Principe :} tester toutes les combinaisons
+	possibles de caractères.
+	
+	\item \textbf{Efficacité :} cette méthode peut être
+	rapide contre les mots de passe courts et simples.
+	
+	\item \textbf{Limite :} le temps nécessaire augmente
+	considérablement avec la longueur et la complexité
+	du mot de passe.
+\end{itemize}
+
+\subsection{L'attaque par dictionnaire}
+
+L'attaque par dictionnaire consiste à tester une liste
+préétablie de mots de passe probables plutôt que toutes
+les combinaisons possibles.
+
+Les attaquants utilisent des listes contenant notamment :
+
+\begin{itemize}
+	\item Des mots courants et des prénoms.
+	\item Des dates de naissance et des noms de villes.
+	\item Des suites de chiffres simples comme \texttt{123456}.
+	\item Des combinaisons fréquentes comme \texttt{azerty123}.
+	\item Des mots de passe déjà présents dans d'anciennes
+	fuites de données.
+\end{itemize}
+
+\textbf{Ses principales caractéristiques :}
+
+\begin{itemize}
+	\item \textbf{Principe :} tester des mots et des
+	combinaisons considérés comme probables.
+	
+	\item \textbf{Efficacité :} cette méthode est particulièrement
+	performante contre les mots de passe basés sur des
+	informations personnelles ou des expressions courantes.
+	
+	\item \textbf{Limite :} elle est moins efficace contre
+	les mots de passe longs, uniques et imprévisibles.
+\end{itemize}
+
+\subsection{Comparaison entre les deux attaques}
+
+Les deux techniques cherchent à découvrir un mot de passe,
+mais elles utilisent des méthodes différentes.
+
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.5}
+	\small
+	
+	\begin{tabular}{|p{3cm}|p{5cm}|p{5cm}|}
+		\hline
+		\textbf{Critère} &
+		\textbf{Force brute} &
+		\textbf{Attaque par dictionnaire} \\
+		\hline
+		
+		Principe &
+		Tester toutes les combinaisons possibles. &
+		Tester une liste de mots et de combinaisons probables. \\
+		\hline
+		
+		Méthode &
+		Recherche exhaustive et automatisée. &
+		Recherche basée sur des listes préétablies. \\
+		\hline
+		
+		Cible privilégiée &
+		Mots de passe courts ou peu complexes. &
+		Mots de passe courants ou prévisibles. \\
+		\hline
+		
+		Limite &
+		Temps de calcul élevé pour les mots de passe longs. &
+		Dépendance à la qualité et au contenu du dictionnaire. \\
+		\hline
+	\end{tabular}
+	
+	\caption{Comparaison entre la force brute et l'attaque par dictionnaire}
+\end{table}
+
+\subsection{Les moyens de protection contre ces attaques}
+
+Plusieurs mesures permettent de réduire considérablement
+les risques liés aux attaques automatisées.
+
+\begin{itemize}
+	\item Utiliser des mots de passe longs et difficiles
+	à deviner.
+	\item Éviter les informations personnelles et les
+	combinaisons trop courantes.
+	\item Utiliser un mot de passe unique pour chaque compte.
+	\item Activer l'authentification à deux facteurs.
+	\item Mettre en place une limitation du nombre de
+	tentatives de connexion.
+	\item Utiliser des mécanismes de hachage sécurisés
+	pour protéger les mots de passe stockés.
+\end{itemize}
+
+\section{Synthèse des menaces}
+
+Les trois sous-axes étudiés présentent différentes
+méthodes d'attaque, mais poursuivent un objectif commun :
+obtenir un accès non autorisé aux comptes numériques.
+
+Le tableau suivant résume leurs principales caractéristiques.
+
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.5}
+	\small
+	
+	\begin{tabular}{|p{2.8cm}|p{5cm}|p{5cm}|}
+		\hline
+		\textbf{Sous-axe} &
+		\textbf{Mode opératoire} &
+		\textbf{Facteur de vulnérabilité} \\
+		\hline
+		
+		Piratage des comptes &
+		Hameçonnage, logiciels espions et exploitation
+		de failles de sécurité. &
+		Manque de vigilance et appareils insuffisamment protégés. \\
+		\hline
+		
+		Vol et fuite des mots de passe &
+		Intrusion dans les bases de données et récupération
+		des identifiants. &
+		Mauvaise protection des données et réutilisation
+		des mots de passe. \\
+		\hline
+		
+		Force brute et dictionnaire &
+		Essais automatisés de combinaisons ou de mots
+		de passe probables. &
+		Mots de passe courts, faibles ou prévisibles. \\
+		\hline
+	\end{tabular}
+	
+	\caption{Synthèse des principales menaces liées aux mots de passe}
+\end{table}
+
+\section{Conclusion de l'axe}
+
+Cet axe a permis d'identifier les principales menaces
+qui pèsent sur la sécurité des mots de passe.
+
+Le piratage des comptes montre que les attaquants peuvent
+exploiter les erreurs humaines, les techniques de
+manipulation et les vulnérabilités informatiques pour
+accéder aux comptes des utilisateurs.
+
+Le vol et la fuite des mots de passe démontrent également
+qu'un utilisateur peut être victime d'une attaque même
+lorsqu'il adopte de bonnes pratiques, notamment lorsque
+le service qu'il utilise présente des failles de sécurité.
+
+Enfin, les attaques par force brute et par dictionnaire
+illustrent les risques liés aux mots de passe courts,
+simples ou prévisibles.
+
+En définitive, la compréhension de ces menaces constitue
+une étape essentielle pour renforcer la sécurité des
+comptes numériques. Elle permet de mieux comprendre
+la nécessité d'utiliser des mots de passe longs, uniques
+et difficiles à deviner, ainsi que de mettre en place
+des mécanismes de protection adaptés.
+
+Les solutions techniques et les bonnes pratiques
+permettant de prévenir ces risques seront abordées
+dans les axes suivants.

@@ -1,4 +1,112 @@
-
 \begin{frame}{Axe 1 : Les risques et les menaces liés aux mots de passe}
-  ...
+	\framesubtitle{Vue d'ensemble}
+	\begin{alertblock}{Constat}
+		Le mot de passe reste le moyen d'authentification le plus répandu, mais
+		il constitue également le maillon faible le plus exploité lors des
+		cyberattaques.
+	\end{alertblock}
+	
+	\vspace{0.4cm}
+	
+	\begin{itemize}
+		\setlength\itemsep{0.6em}
+		\item \textbf{Exposition massive :} Chaque utilisateur gère en moyenne des dizaines de comptes en ligne.
+		\item \textbf{Cible privilégiée :} Un identifiant compromis ouvre souvent l'accès à des données sensibles (bancaires, personnelles, professionnelles).
+		\item \textbf{Diversité des menaces :} Les attaquants combinent l'ingénierie sociale, l'exploitation de fuites de données et des outils automatisés.
+	\end{itemize}
 \end{frame}
+
+\begin{frame}{1.1 Le piratage des comptes}
+	La prise de contrôle d'un compte (\textit{Account Takeover}) survient
+	lorsqu'un tiers accède illégitimement à l'espace d'un utilisateur.
+	
+	\vspace{0.3cm}
+	
+	\begin{itemize}
+		\setlength\itemsep{0.5em}
+		\item \textbf{Hameçonnage (\textit{Phishing}) :} Création de faux sites web imitant des services légitimes pour inciter la victime à saisir son mot de passe.
+		\item \textbf{Logiciels malveillants (\textit{Keyloggers}) :} Programmes espions enregistrant les frappes au clavier à l'insu de l'utilisateur.
+		\item \textbf{Conséquences directes :} Usurpation d'identité, fraude financière, vol de données confidentielles ou rebond vers d'autres comptes liés (ex. : boîte mail principale).
+	\end{itemize}
+	
+	\vspace{0.2cm}
+	
+	\begin{block}{Point critique}
+		Le piratage de la boîte mail principale permet souvent de réinitialiser
+		les mots de passe de tous les autres services associés.
+	\end{block}
+\end{frame}
+
+\begin{frame}{1.2 Le vol et la fuite des mots de passe}
+	Même un mot de passe robuste peut être compromis si le service qui
+	l'héberge subit une intrusion.
+	
+	\vspace{0.3cm}
+	
+	\begin{itemize}
+		\setlength\itemsep{0.5em}
+		\item \textbf{Fuites de bases de données (\textit{Data Breaches}) :} Piratage des serveurs d'une entreprise exposant des millions d'identifiants sur le web.
+		\item \textbf{Mauvais stockage :} Si les mots de passe ne sont pas correctement chiffrés (hachés) par le site, ils deviennent directement lisibles.
+		\item \textbf{Le bourrage d'identifiants (\textit{Credential Stuffing}) :} Les pirates testent automatiquement les couples email/mot de passe volés sur d'autres plateformes (banques, réseaux sociaux).
+	\end{itemize}
+	
+	\vspace{0.2cm}
+	
+	\begin{alertblock}{Danger de la réutilisation}
+		Utiliser le même mot de passe sur plusieurs sites transforme une seule
+		fuite de données en une compromission générale de tous vos comptes.
+	\end{alertblock}
+\end{frame}
+
+\begin{frame}{1.3 Les attaques par force brute et par dictionnaire}
+	Les cybercriminels utilisent des logiciels capables de tester des milliers,
+	voire des milliards de combinaisons par seconde.
+	
+	\vspace{0.3cm}
+	
+	\begin{columns}[T]
+		\column{0.48\textwidth}
+		\begin{block}{Attaque par force brute}
+			\begin{itemize}
+				\setlength\itemsep{0.4em}
+				\item Teste \textbf{toutes les combinaisons possibles} de caractères de façon systématique (\texttt{aaaa}, \texttt{aaab}...).
+				\item Très efficace contre les mots de passe courts (moins de 8 caractères).
+				\item Ralentie exponentiellement par l'allongement du mot de passe.
+			\end{itemize}
+		\end{block}
+		
+		\column{0.48\textwidth}
+		\begin{alertblock}{Attaque par dictionnaire}
+			\begin{itemize}
+				\setlength\itemsep{0.4em}
+				\item Teste en priorité une liste préétablie de \textbf{mots courants}, prénoms, dates et mots de passe déjà fuités.
+				\item Beaucoup plus rapide que la force brute classique.
+				\item Cible les habitudes humaines prévisibles (ex. : \texttt{Soleil2024!}).
+			\end{itemize}
+		\end{alertblock}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{Résumé de l'Axe 1}
+	\begin{block}{Synthèse}
+		Les menaces pèsent à la fois sur le comportement de l'utilisateur
+		(hameçonnage, réutilisation) et sur les infrastructures (fuites de
+		données, puissance de calcul).
+	\end{block}
+	
+	\vspace{0.3cm}
+	
+	\begin{itemize}
+		\setlength\itemsep{0.5em}
+		\item Le \textbf{piratage de compte} exploite souvent la négligence ou la ruse (\textit{phishing}).
+		\item Les \textbf{fuites de données} rendent la réutilisation d'un même mot de passe extrêmement risquée.
+		\item Les \textbf{attaques automatisées} (force brute et dictionnaire) cassent rapidement les mots de passe courts ou prévisibles.
+	\end{itemize}
+	
+	\vspace{0.5cm}
+	
+	\begin{center}
+		\large \textbf{\color{structure.fg} Face à ces menaces, il est indispensable d'adopter des critères de sécurité stricts (Axe 2).}
+	\end{center}
+\end{frame}
+
