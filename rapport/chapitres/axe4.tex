@@ -1,4 +1,354 @@
 
 \chapter{Axe 4 : Les bonnes pratiques et les stratégies de sécurisation}
 
-...
+\section{Introduction}
+
+Les mécanismes techniques de protection des mots de passe,
+tels que le chiffrement, le hachage ou l'authentification
+à deux facteurs, ne suffisent pas à eux seuls à garantir
+la sécurité d'un compte. Un mot de passe robuste peut
+être divulgué par une erreur, une négligence ou une
+manipulation de l'utilisateur.
+
+Les attaquants le savent : il est souvent plus simple de
+tromper une personne que de contourner un système bien
+protégé. Le facteur humain constitue donc un maillon
+essentiel de la chaîne de sécurité.
+
+Cet axe étudie les bonnes pratiques et les stratégies
+permettant de réduire ce risque. Il aborde trois points
+complémentaires : la sensibilisation des utilisateurs,
+le renouvellement des mots de passe en cas de compromission,
+et la prévention contre le phishing et les erreurs humaines.
+
+\section{La sensibilisation des utilisateurs}
+
+\subsection{Définition et enjeux}
+
+La sensibilisation consiste à informer et à former les
+utilisateurs afin qu'ils comprennent les risques liés
+aux mots de passe et qu'ils adoptent les bons réflexes
+au quotidien.
+
+Elle répond à un constat simple : une grande partie des
+incidents de sécurité provient de comportements
+inadaptés, comme l'utilisation de mots de passe faibles,
+leur réutilisation sur plusieurs services ou leur partage
+avec d'autres personnes.
+
+Un utilisateur sensibilisé devient un acteur de la sécurité
+et non plus seulement une source de vulnérabilité.
+
+\subsection{Les objectifs de la sensibilisation}
+
+\begin{itemize}
+	\item Expliquer les conséquences d'un mot de passe faible
+	ou volé.
+	\item Apprendre à créer des mots de passe longs et uniques,
+	ou à utiliser un gestionnaire de mots de passe.
+	\item Interdire le partage des identifiants, y compris
+	entre collègues ou avec des proches.
+	\item Encourager l'activation de l'authentification
+	à deux facteurs.
+	\item Apprendre à reconnaître et à signaler les situations
+	suspectes.
+\end{itemize}
+
+\subsection{Les moyens de sensibilisation}
+
+Plusieurs moyens peuvent être combinés pour toucher
+un public varié.
+
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.5}
+	\small
+	
+	\begin{tabular}{|p{3.2cm}|p{5cm}|p{4.5cm}|}
+		\hline
+		\textbf{Moyen} & \textbf{Description} & \textbf{Intérêt} \\
+		\hline
+		Formations &
+		Séances en présentiel ou en ligne sur les risques
+		et les bonnes pratiques. &
+		Échanges directs et questions-réponses. \\
+		\hline
+		Campagnes d'information &
+		Courriels, affiches et rappels réguliers. &
+		Entretien de la vigilance dans le temps. \\
+		\hline
+		Simulations d'attaques &
+		Faux messages de phishing envoyés aux utilisateurs
+		dans un cadre contrôlé. &
+		Mise en situation réelle et mesure du niveau de
+		vigilance. \\
+		\hline
+		Vidéos et supports courts &
+		Contenus pédagogiques de quelques minutes. &
+		Diffusion large et mémorisation facilitée. \\
+		\hline
+	\end{tabular}
+	
+	\caption{Les principaux moyens de sensibilisation}
+\end{table}
+
+
+\subsection{Les conditions d'efficacité}
+
+La sensibilisation n'est efficace que si elle est régulière,
+adaptée au public visé et accompagnée d'exemples concrets.
+Une action ponctuelle est vite oubliée.
+
+Il est également préférable d'adopter un ton pédagogique
+plutôt que culpabilisant : un utilisateur qui craint
+d'être sanctionné aura tendance à cacher ses erreurs au
+lieu de les signaler rapidement.
+
+\section{Le renouvellement des mots de passe en cas de compromission}
+
+\subsection{La notion de compromission}
+
+Un mot de passe est compromis lorsqu'il a été divulgué,
+volé ou deviné par une personne non autorisée, ou lorsqu'il
+existe un doute sérieux en ce sens.
+
+Une compromission peut avoir plusieurs origines :
+
+\begin{itemize}
+	\item une fuite de données chez un fournisseur de service ;
+	\item un message de phishing ayant conduit l'utilisateur
+	à saisir son mot de passe sur un faux site ;
+	\item un logiciel malveillant installé sur un appareil ;
+	\item l'utilisation d'un appareil public ou non sécurisé ;
+	\item le partage volontaire ou accidentel du mot de passe.
+\end{itemize}
+
+\subsection{Les signes d'une compromission}
+
+\begin{itemize}
+	\item Connexion depuis un lieu ou un appareil inconnu.
+	\item Notification d'une alerte de sécurité ou d'une
+	fuite de données concernant un service utilisé.
+	\item Modification inattendue des paramètres du compte
+	(adresse de messagerie, numéro de téléphone, mot de passe).
+	\item Messages ou opérations que l'utilisateur n'a pas
+	effectués.
+	\item Réception de codes de vérification non demandés.
+\end{itemize}
+
+\subsection{La procédure à suivre}
+
+Dès qu'une compromission est constatée ou suspectée,
+il faut réagir rapidement.
+
+\begin{enumerate}
+	\item Changer immédiatement le mot de passe du compte
+	concerné, depuis un appareil de confiance, en choisissant
+	un mot de passe nouveau et unique.
+	\item Changer également le mot de passe de tous les autres
+	comptes où le même mot de passe, ou un mot de passe
+	similaire, était utilisé.
+	\item Activer l'authentification à deux facteurs si elle
+	ne l'était pas déjà.
+	\item Fermer les sessions ouvertes et révoquer les appareils
+	ou applications connectés que l'on ne reconnaît pas.
+	\item Vérifier les informations de récupération du compte
+	(adresse de secours, numéro de téléphone).
+	\item Analyser l'appareil avec un antivirus si un logiciel
+	malveillant est suspecté.
+	\item Signaler l'incident au service informatique ou au
+	fournisseur du service, et surveiller le compte par la suite.
+\end{enumerate}
+
+\subsection{L'importance de la réutilisation des mots de passe}
+
+Lorsqu'un mot de passe est volé, les attaquants l'essaient
+automatiquement sur de nombreux autres services. Cette
+technique est appelée \textit{credential stuffing}
+(bourrage d'identifiants).
+
+C'est pourquoi la réutilisation d'un même mot de passe
+est dangereuse : la compromission d'un seul compte peut
+entraîner celle de plusieurs autres. Un mot de passe unique
+par compte limite l'impact d'une fuite à un seul service.
+
+\subsection{Renouvellement périodique et renouvellement en cas de compromission}
+
+Pendant longtemps, il était courant d'imposer le changement
+des mots de passe tous les trois ou six mois. Les
+recommandations actuelles du NIST déconseillent cette
+pratique lorsqu'elle est systématique : elle pousse les
+utilisateurs à choisir des variantes faciles à deviner.
+Elles recommandent en revanche d'imposer un changement
+lorsqu'il existe une preuve de compromission.
+
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.5}
+	\small
+	
+	\begin{tabular}{|p{2.8cm}|p{5cm}|p{5cm}|}
+		\hline
+		\textbf{Critère} &
+		\textbf{Renouvellement périodique} &
+		\textbf{Renouvellement en cas de compromission} \\
+		\hline
+		Déclenchement &
+		À date fixe, quelle que soit la situation. &
+		Lorsqu'une fuite ou un incident est détecté. \\
+		\hline
+		Comportement induit &
+		Risque de modifications minimes et prévisibles. &
+		Changement réel et motivé par un risque identifié. \\
+		\hline
+		Efficacité &
+		Limitée si le mot de passe n'a pas été exposé. &
+		Élevée, car elle coupe l'accès de l'attaquant. \\
+		\hline
+	\end{tabular}
+	
+	\caption{Deux approches du renouvellement des mots de passe}
+\end{table}
+
+\section{La prévention contre le phishing et les erreurs humaines}
+
+\subsection{Définition du phishing}
+
+Le phishing, ou hameçonnage, est une technique de fraude qui
+consiste à se faire passer pour un organisme de confiance
+(banque, administration, service en ligne, collègue) afin
+d'inciter la victime à communiquer ses identifiants ou à
+cliquer sur un lien malveillant.
+
+Les messages utilisent souvent l'urgence, la peur ou
+l'appât du gain pour pousser l'utilisateur à agir sans
+réfléchir.
+
+\subsection{Les principales formes de phishing}
+
+\begin{table}[htbp]
+	\centering
+	\renewcommand{\arraystretch}{1.5}
+	\small
+	
+	\begin{tabular}{|p{3.3cm}|p{9.5cm}|}
+		\hline
+		\textbf{Forme} & \textbf{Description} \\
+		\hline
+		Phishing par courriel &
+		Message de masse imitant un service connu et
+		contenant un lien vers un faux site. \\
+		\hline
+		Spear phishing &
+		Attaque ciblée, personnalisée avec des informations
+		sur la victime. \\
+		\hline
+		Smishing &
+		Hameçonnage par SMS, souvent avec un lien raccourci. \\
+		\hline
+		Vishing &
+		Hameçonnage par appel téléphonique, où l'attaquant
+		se fait passer pour un conseiller. \\
+		\hline
+		Faux sites &
+		Pages imitant l'apparence d'un site officiel pour
+		récupérer les identifiants saisis. \\
+		\hline
+	\end{tabular}
+	
+	\caption{Les principales formes de phishing}
+\end{table}
+
+\subsection{Les indices permettant de reconnaître un message frauduleux}
+
+\begin{itemize}
+	\item L'adresse de l'expéditeur est inhabituelle ou
+	légèrement modifiée (par exemple un chiffre à la place
+	d'une lettre).
+	\item Le message crée un sentiment d'urgence ou menace
+	de suspendre un compte.
+	\item Le texte contient des fautes d'orthographe ou des
+	tournures inhabituelles.
+	\item L'adresse réelle du lien ne correspond pas au site
+	officiel.
+	\item Le message demande de communiquer un mot de passe
+	ou un code de vérification.
+\end{itemize}
+
+
+\subsection{Les mesures de protection contre le phishing}
+
+\begin{itemize}
+	\item Ne jamais communiquer son mot de passe ou un code
+	de vérification par courriel, SMS ou téléphone : un service
+	légitime ne les demande pas.
+	\item Accéder aux services en saisissant soi-même l'adresse
+	du site ou en utilisant un favori, plutôt qu'en cliquant
+	sur un lien reçu.
+	\item Vérifier l'adresse complète du site avant de saisir
+	des identifiants.
+	\item Utiliser un gestionnaire de mots de passe : il ne
+	propose généralement pas le remplissage automatique sur
+	un site dont l'adresse diffère du site enregistré,
+	ce qui peut alerter l'utilisateur.
+	\item Activer l'authentification à deux facteurs, et
+	privilégier les clés de sécurité ou les passkeys fondées sur
+	FIDO2, qui offrent une meilleure résistance au phishing.
+	\item Maintenir à jour les systèmes, les navigateurs et les
+	antivirus.
+\end{itemize}
+
+\subsection{Les erreurs humaines fréquentes}
+
+Au-delà du phishing, plusieurs comportements courants
+affaiblissent la sécurité des mots de passe.
+
+\begin{itemize}
+	\item Réutiliser le même mot de passe sur plusieurs comptes.
+	\item Choisir un mot de passe facile à deviner
+	(date de naissance, prénom, suite de chiffres).
+	\item Noter un mot de passe sur un papier visible ou dans
+	un fichier non protégé.
+	\item Partager son mot de passe avec un collègue ou un proche.
+	\item Se connecter à un compte sensible sur un appareil public
+	ou un réseau Wi-Fi non sécurisé.
+	\item Ignorer les alertes de sécurité ou reporter les mises
+	à jour.
+\end{itemize}
+
+\subsection{Le rôle de l'organisation}
+
+La prévention ne repose pas uniquement sur l'utilisateur.
+Une organisation peut réduire les conséquences des erreurs
+humaines en mettant en place plusieurs mesures :
+
+\begin{itemize}
+	\item un canal simple pour signaler un message suspect ;
+	\item une politique de mots de passe claire et réaliste ;
+	\item l'authentification multifacteur obligatoire pour
+	les comptes sensibles ;
+	\item le principe du moindre privilège, qui limite les
+	droits de chaque compte au strict nécessaire ;
+	\item une culture de confiance où le signalement d'une
+	erreur n'entraîne pas de sanction injustifiée.
+\end{itemize}
+
+\section{Conclusion de l'axe}
+
+Cet axe a montré que la sécurité des mots de passe repose
+autant sur les comportements que sur les techniques.
+
+La sensibilisation permet aux utilisateurs de comprendre
+les risques et d'adopter les bons réflexes. Le renouvellement
+des mots de passe en cas de compromission, accompagné de
+mesures complémentaires comme l'activation de la double
+authentification, permet de limiter rapidement les dégâts
+d'une fuite. Enfin, la prévention contre le phishing et les
+erreurs humaines réduit les occasions pour un attaquant
+d'obtenir les identifiants.
+
+En définitive, l'utilisateur est le premier maillon de la
+sécurité des mots de passe. Associé aux solutions techniques
+étudiées dans l'axe précédent, un comportement vigilant et
+informé constitue la meilleure protection des comptes
+numériques.
